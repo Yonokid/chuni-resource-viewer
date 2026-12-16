@@ -1,0 +1,7 @@
+node_modules
+.next
+.git
+.env*
+.claude
+public/chuni/[0-9]*
+public/maimai/[0-9]*
